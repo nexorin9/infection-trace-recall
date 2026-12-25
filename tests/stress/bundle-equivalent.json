@@ -1,0 +1,2802 @@
+[
+  {
+    "case_no": "<SYN-CASE-00001>",
+    "specimen_no": "<SYN-SPEC-00001>",
+    "or_no": "<SYN-OR-00001>",
+    "lot_no": "<SYN-LOT-00001>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00001>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00001>",
+      "cssd_drop": "<SYN-LOT-00001>,SSD-02,2024-02-02,<SYN-OR-00001>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00002>",
+    "specimen_no": "<SYN-SPEC-00002>",
+    "or_no": "<SYN-OR-00002>",
+    "lot_no": "<SYN-LOT-00002>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00002>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00002>",
+      "cssd_drop": "<SYN-LOT-00002>,SSD-03,2024-03-03,<SYN-OR-00002>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00003>",
+    "specimen_no": "<SYN-SPEC-00003>",
+    "or_no": "<SYN-OR-00003>",
+    "lot_no": "<SYN-LOT-00003>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00003>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00003>",
+      "cssd_drop": "<SYN-LOT-00003>,SSD-04,2024-04-04,<SYN-OR-00003>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00004>",
+    "specimen_no": "<SYN-SPEC-00004>",
+    "or_no": "<SYN-OR-00004>",
+    "lot_no": "<SYN-LOT-00004>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00004>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00004>",
+      "cssd_drop": "<SYN-LOT-00004>,SSD-05,2024-05-05,<SYN-OR-00004>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00005>",
+    "specimen_no": "<SYN-SPEC-00005>",
+    "or_no": "<SYN-OR-00005>",
+    "lot_no": "<SYN-LOT-00005>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00005>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00005>",
+      "cssd_drop": "<SYN-LOT-00005>,SSD-06,2024-06-06,<SYN-OR-00005>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00006>",
+    "specimen_no": "<SYN-SPEC-00006>",
+    "or_no": "<SYN-OR-00006>",
+    "lot_no": "<SYN-LOT-00006>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00006>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00006>",
+      "cssd_drop": "<SYN-LOT-00006>,SSD-01,2024-07-07,<SYN-OR-00006>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00007>",
+    "specimen_no": "<SYN-SPEC-00007>",
+    "or_no": "<SYN-OR-00007>",
+    "lot_no": "<SYN-LOT-00007>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00007>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00007>",
+      "cssd_drop": "<SYN-LOT-00007>,SSD-02,2024-08-08,<SYN-OR-00007>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00008>",
+    "specimen_no": "<SYN-SPEC-00008>",
+    "or_no": "<SYN-OR-00008>",
+    "lot_no": "<SYN-LOT-00008>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00008>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00008>",
+      "cssd_drop": "<SYN-LOT-00008>,SSD-03,2024-09-09,<SYN-OR-00008>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00009>",
+    "specimen_no": "<SYN-SPEC-00009>",
+    "or_no": "<SYN-OR-00009>",
+    "lot_no": "<SYN-LOT-00009>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00009>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00009>",
+      "cssd_drop": "<SYN-LOT-00009>,SSD-04,2024-10-10,<SYN-OR-00009>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00010>",
+    "specimen_no": "<SYN-SPEC-00010>",
+    "or_no": "<SYN-OR-00010>",
+    "lot_no": "<SYN-LOT-00010>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00010>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00010>",
+      "cssd_drop": "<SYN-LOT-00010>,SSD-05,2024-11-11,<SYN-OR-00010>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00011>",
+    "specimen_no": "<SYN-SPEC-00011>",
+    "or_no": "<SYN-OR-00011>",
+    "lot_no": "<SYN-LOT-00011>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00011>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00011>",
+      "cssd_drop": "<SYN-LOT-00011>,SSD-06,2024-12-12,<SYN-OR-00011>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00012>",
+    "specimen_no": "<SYN-SPEC-00012>",
+    "or_no": "<SYN-OR-00012>",
+    "lot_no": "<SYN-LOT-00012>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00012>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00012>",
+      "cssd_drop": "<SYN-LOT-00012>,SSD-01,2024-01-13,<SYN-OR-00012>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00013>",
+    "specimen_no": "<SYN-SPEC-00013>",
+    "or_no": "<SYN-OR-00013>",
+    "lot_no": "<SYN-LOT-00013>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00013>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00013>",
+      "cssd_drop": "<SYN-LOT-00013>,SSD-02,2024-02-14,<SYN-OR-00013>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00014>",
+    "specimen_no": "<SYN-SPEC-00014>",
+    "or_no": "<SYN-OR-00014>",
+    "lot_no": "<SYN-LOT-00014>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00014>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00014>",
+      "cssd_drop": "<SYN-LOT-00014>,SSD-03,2024-03-15,<SYN-OR-00014>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00015>",
+    "specimen_no": "<SYN-SPEC-00015>",
+    "or_no": "<SYN-OR-00015>",
+    "lot_no": "<SYN-LOT-00015>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00015>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00015>",
+      "cssd_drop": "<SYN-LOT-00015>,SSD-04,2024-04-16,<SYN-OR-00015>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00016>",
+    "specimen_no": "<SYN-SPEC-00016>",
+    "or_no": "<SYN-OR-00016>",
+    "lot_no": "<SYN-LOT-00016>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00016>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00016>",
+      "cssd_drop": "<SYN-LOT-00016>,SSD-05,2024-05-17,<SYN-OR-00016>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00017>",
+    "specimen_no": "<SYN-SPEC-00017>",
+    "or_no": "<SYN-OR-00017>",
+    "lot_no": "<SYN-LOT-00017>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00017>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00017>",
+      "cssd_drop": "<SYN-LOT-00017>,SSD-06,2024-06-18,<SYN-OR-00017>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00018>",
+    "specimen_no": "<SYN-SPEC-00018>",
+    "or_no": "<SYN-OR-00018>",
+    "lot_no": "<SYN-LOT-00018>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00018>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00018>",
+      "cssd_drop": "<SYN-LOT-00018>,SSD-01,2024-07-19,<SYN-OR-00018>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00019>",
+    "specimen_no": "<SYN-SPEC-00019>",
+    "or_no": "<SYN-OR-00019>",
+    "lot_no": "<SYN-LOT-00019>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00019>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00019>",
+      "cssd_drop": "<SYN-LOT-00019>,SSD-02,2024-08-20,<SYN-OR-00019>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00020>",
+    "specimen_no": "<SYN-SPEC-00020>",
+    "or_no": "<SYN-OR-00020>",
+    "lot_no": "<SYN-LOT-00020>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00020>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00020>",
+      "cssd_drop": "<SYN-LOT-00020>,SSD-03,2024-09-21,<SYN-OR-00020>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00021>",
+    "specimen_no": "<SYN-SPEC-00021>",
+    "or_no": "<SYN-OR-00021>",
+    "lot_no": "<SYN-LOT-00021>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00021>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00021>",
+      "cssd_drop": "<SYN-LOT-00021>,SSD-04,2024-10-22,<SYN-OR-00021>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00022>",
+    "specimen_no": "<SYN-SPEC-00022>",
+    "or_no": "<SYN-OR-00022>",
+    "lot_no": "<SYN-LOT-00022>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00022>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00022>",
+      "cssd_drop": "<SYN-LOT-00022>,SSD-05,2024-11-23,<SYN-OR-00022>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00023>",
+    "specimen_no": "<SYN-SPEC-00023>",
+    "or_no": "<SYN-OR-00023>",
+    "lot_no": "<SYN-LOT-00023>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00023>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00023>",
+      "cssd_drop": "<SYN-LOT-00023>,SSD-06,2024-12-24,<SYN-OR-00023>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00024>",
+    "specimen_no": "<SYN-SPEC-00024>",
+    "or_no": "<SYN-OR-00024>",
+    "lot_no": "<SYN-LOT-00024>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00024>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00024>",
+      "cssd_drop": "<SYN-LOT-00024>,SSD-01,2024-01-25,<SYN-OR-00024>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00025>",
+    "specimen_no": "<SYN-SPEC-00025>",
+    "or_no": "<SYN-OR-00025>",
+    "lot_no": "<SYN-LOT-00025>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00025>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00025>",
+      "cssd_drop": "<SYN-LOT-00025>,SSD-02,2024-02-26,<SYN-OR-00025>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00026>",
+    "specimen_no": "<SYN-SPEC-00026>",
+    "or_no": "<SYN-OR-00026>",
+    "lot_no": "<SYN-LOT-00026>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00026>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00026>",
+      "cssd_drop": "<SYN-LOT-00026>,SSD-03,2024-03-27,<SYN-OR-00026>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00027>",
+    "specimen_no": "<SYN-SPEC-00027>",
+    "or_no": "<SYN-OR-00027>",
+    "lot_no": "<SYN-LOT-00027>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00027>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00027>",
+      "cssd_drop": "<SYN-LOT-00027>,SSD-04,2024-04-28,<SYN-OR-00027>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00028>",
+    "specimen_no": "<SYN-SPEC-00028>",
+    "or_no": "<SYN-OR-00028>",
+    "lot_no": "<SYN-LOT-00028>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00028>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00028>",
+      "cssd_drop": "<SYN-LOT-00028>,SSD-05,2024-05-01,<SYN-OR-00028>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00029>",
+    "specimen_no": "<SYN-SPEC-00029>",
+    "or_no": "<SYN-OR-00029>",
+    "lot_no": "<SYN-LOT-00029>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00029>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00029>",
+      "cssd_drop": "<SYN-LOT-00029>,SSD-06,2024-06-02,<SYN-OR-00029>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00030>",
+    "specimen_no": "<SYN-SPEC-00030>",
+    "or_no": "<SYN-OR-00030>",
+    "lot_no": "<SYN-LOT-00030>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00030>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00030>",
+      "cssd_drop": "<SYN-LOT-00030>,SSD-01,2024-07-03,<SYN-OR-00030>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00031>",
+    "specimen_no": "<SYN-SPEC-00031>",
+    "or_no": "<SYN-OR-00031>",
+    "lot_no": "<SYN-LOT-00031>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00031>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00031>",
+      "cssd_drop": "<SYN-LOT-00031>,SSD-02,2024-08-04,<SYN-OR-00031>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00032>",
+    "specimen_no": "<SYN-SPEC-00032>",
+    "or_no": "<SYN-OR-00032>",
+    "lot_no": "<SYN-LOT-00032>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00032>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00032>",
+      "cssd_drop": "<SYN-LOT-00032>,SSD-03,2024-09-05,<SYN-OR-00032>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00033>",
+    "specimen_no": "<SYN-SPEC-00033>",
+    "or_no": "<SYN-OR-00033>",
+    "lot_no": "<SYN-LOT-00033>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00033>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00033>",
+      "cssd_drop": "<SYN-LOT-00033>,SSD-04,2024-10-06,<SYN-OR-00033>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00034>",
+    "specimen_no": "<SYN-SPEC-00034>",
+    "or_no": "<SYN-OR-00034>",
+    "lot_no": "<SYN-LOT-00034>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00034>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00034>",
+      "cssd_drop": "<SYN-LOT-00034>,SSD-05,2024-11-07,<SYN-OR-00034>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00035>",
+    "specimen_no": "<SYN-SPEC-00035>",
+    "or_no": "<SYN-OR-00035>",
+    "lot_no": "<SYN-LOT-00035>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00035>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00035>",
+      "cssd_drop": "<SYN-LOT-00035>,SSD-06,2024-12-08,<SYN-OR-00035>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00036>",
+    "specimen_no": "<SYN-SPEC-00036>",
+    "or_no": "<SYN-OR-00036>",
+    "lot_no": "<SYN-LOT-00036>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00036>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00036>",
+      "cssd_drop": "<SYN-LOT-00036>,SSD-01,2024-01-09,<SYN-OR-00036>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00037>",
+    "specimen_no": "<SYN-SPEC-00037>",
+    "or_no": "<SYN-OR-00037>",
+    "lot_no": "<SYN-LOT-00037>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00037>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00037>",
+      "cssd_drop": "<SYN-LOT-00037>,SSD-02,2024-02-10,<SYN-OR-00037>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00038>",
+    "specimen_no": "<SYN-SPEC-00038>",
+    "or_no": "<SYN-OR-00038>",
+    "lot_no": "<SYN-LOT-00038>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00038>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00038>",
+      "cssd_drop": "<SYN-LOT-00038>,SSD-03,2024-03-11,<SYN-OR-00038>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00039>",
+    "specimen_no": "<SYN-SPEC-00039>",
+    "or_no": "<SYN-OR-00039>",
+    "lot_no": "<SYN-LOT-00039>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00039>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00039>",
+      "cssd_drop": "<SYN-LOT-00039>,SSD-04,2024-04-12,<SYN-OR-00039>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00040>",
+    "specimen_no": "<SYN-SPEC-00040>",
+    "or_no": "<SYN-OR-00040>",
+    "lot_no": "<SYN-LOT-00040>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00040>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00040>",
+      "cssd_drop": "<SYN-LOT-00040>,SSD-05,2024-05-13,<SYN-OR-00040>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00041>",
+    "specimen_no": "<SYN-SPEC-00041>",
+    "or_no": "<SYN-OR-00041>",
+    "lot_no": "<SYN-LOT-00041>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00041>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00041>",
+      "cssd_drop": "<SYN-LOT-00041>,SSD-06,2024-06-14,<SYN-OR-00041>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00042>",
+    "specimen_no": "<SYN-SPEC-00042>",
+    "or_no": "<SYN-OR-00042>",
+    "lot_no": "<SYN-LOT-00042>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00042>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00042>",
+      "cssd_drop": "<SYN-LOT-00042>,SSD-01,2024-07-15,<SYN-OR-00042>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00043>",
+    "specimen_no": "<SYN-SPEC-00043>",
+    "or_no": "<SYN-OR-00043>",
+    "lot_no": "<SYN-LOT-00043>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00043>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00043>",
+      "cssd_drop": "<SYN-LOT-00043>,SSD-02,2024-08-16,<SYN-OR-00043>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00044>",
+    "specimen_no": "<SYN-SPEC-00044>",
+    "or_no": "<SYN-OR-00044>",
+    "lot_no": "<SYN-LOT-00044>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00044>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00044>",
+      "cssd_drop": "<SYN-LOT-00044>,SSD-03,2024-09-17,<SYN-OR-00044>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00045>",
+    "specimen_no": "<SYN-SPEC-00045>",
+    "or_no": "<SYN-OR-00045>",
+    "lot_no": "<SYN-LOT-00045>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00045>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00045>",
+      "cssd_drop": "<SYN-LOT-00045>,SSD-04,2024-10-18,<SYN-OR-00045>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00046>",
+    "specimen_no": "<SYN-SPEC-00046>",
+    "or_no": "<SYN-OR-00046>",
+    "lot_no": "<SYN-LOT-00046>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00046>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00046>",
+      "cssd_drop": "<SYN-LOT-00046>,SSD-05,2024-11-19,<SYN-OR-00046>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00047>",
+    "specimen_no": "<SYN-SPEC-00047>",
+    "or_no": "<SYN-OR-00047>",
+    "lot_no": "<SYN-LOT-00047>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00047>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00047>",
+      "cssd_drop": "<SYN-LOT-00047>,SSD-06,2024-12-20,<SYN-OR-00047>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00048>",
+    "specimen_no": "<SYN-SPEC-00048>",
+    "or_no": "<SYN-OR-00048>",
+    "lot_no": "<SYN-LOT-00048>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00048>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00048>",
+      "cssd_drop": "<SYN-LOT-00048>,SSD-01,2024-01-21,<SYN-OR-00048>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00049>",
+    "specimen_no": "<SYN-SPEC-00049>",
+    "or_no": "<SYN-OR-00049>",
+    "lot_no": "<SYN-LOT-00049>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00049>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00049>",
+      "cssd_drop": "<SYN-LOT-00049>,SSD-02,2024-02-22,<SYN-OR-00049>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00050>",
+    "specimen_no": "<SYN-SPEC-00050>",
+    "or_no": "<SYN-OR-00050>",
+    "lot_no": "<SYN-LOT-00050>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00050>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00050>",
+      "cssd_drop": "<SYN-LOT-00050>,SSD-03,2024-03-23,<SYN-OR-00050>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00051>",
+    "specimen_no": "<SYN-SPEC-00051>",
+    "or_no": "<SYN-OR-00051>",
+    "lot_no": "<SYN-LOT-00051>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00051>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00051>",
+      "cssd_drop": "<SYN-LOT-00051>,SSD-04,2024-04-24,<SYN-OR-00051>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00052>",
+    "specimen_no": "<SYN-SPEC-00052>",
+    "or_no": "<SYN-OR-00052>",
+    "lot_no": "<SYN-LOT-00052>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00052>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00052>",
+      "cssd_drop": "<SYN-LOT-00052>,SSD-05,2024-05-25,<SYN-OR-00052>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00053>",
+    "specimen_no": "<SYN-SPEC-00053>",
+    "or_no": "<SYN-OR-00053>",
+    "lot_no": "<SYN-LOT-00053>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00053>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00053>",
+      "cssd_drop": "<SYN-LOT-00053>,SSD-06,2024-06-26,<SYN-OR-00053>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00054>",
+    "specimen_no": "<SYN-SPEC-00054>",
+    "or_no": "<SYN-OR-00054>",
+    "lot_no": "<SYN-LOT-00054>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00054>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00054>",
+      "cssd_drop": "<SYN-LOT-00054>,SSD-01,2024-07-27,<SYN-OR-00054>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00055>",
+    "specimen_no": "<SYN-SPEC-00055>",
+    "or_no": "<SYN-OR-00055>",
+    "lot_no": "<SYN-LOT-00055>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00055>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00055>",
+      "cssd_drop": "<SYN-LOT-00055>,SSD-02,2024-08-28,<SYN-OR-00055>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00056>",
+    "specimen_no": "<SYN-SPEC-00056>",
+    "or_no": "<SYN-OR-00056>",
+    "lot_no": "<SYN-LOT-00056>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00056>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00056>",
+      "cssd_drop": "<SYN-LOT-00056>,SSD-03,2024-09-01,<SYN-OR-00056>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00057>",
+    "specimen_no": "<SYN-SPEC-00057>",
+    "or_no": "<SYN-OR-00057>",
+    "lot_no": "<SYN-LOT-00057>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00057>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00057>",
+      "cssd_drop": "<SYN-LOT-00057>,SSD-04,2024-10-02,<SYN-OR-00057>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00058>",
+    "specimen_no": "<SYN-SPEC-00058>",
+    "or_no": "<SYN-OR-00058>",
+    "lot_no": "<SYN-LOT-00058>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00058>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00058>",
+      "cssd_drop": "<SYN-LOT-00058>,SSD-05,2024-11-03,<SYN-OR-00058>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00059>",
+    "specimen_no": "<SYN-SPEC-00059>",
+    "or_no": "<SYN-OR-00059>",
+    "lot_no": "<SYN-LOT-00059>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00059>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00059>",
+      "cssd_drop": "<SYN-LOT-00059>,SSD-06,2024-12-04,<SYN-OR-00059>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00060>",
+    "specimen_no": "<SYN-SPEC-00060>",
+    "or_no": "<SYN-OR-00060>",
+    "lot_no": "<SYN-LOT-00060>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00060>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00060>",
+      "cssd_drop": "<SYN-LOT-00060>,SSD-01,2024-01-05,<SYN-OR-00060>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00061>",
+    "specimen_no": "<SYN-SPEC-00061>",
+    "or_no": "<SYN-OR-00061>",
+    "lot_no": "<SYN-LOT-00061>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00061>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00061>",
+      "cssd_drop": "<SYN-LOT-00061>,SSD-02,2024-02-06,<SYN-OR-00061>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00062>",
+    "specimen_no": "<SYN-SPEC-00062>",
+    "or_no": "<SYN-OR-00062>",
+    "lot_no": "<SYN-LOT-00062>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00062>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00062>",
+      "cssd_drop": "<SYN-LOT-00062>,SSD-03,2024-03-07,<SYN-OR-00062>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00063>",
+    "specimen_no": "<SYN-SPEC-00063>",
+    "or_no": "<SYN-OR-00063>",
+    "lot_no": "<SYN-LOT-00063>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00063>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00063>",
+      "cssd_drop": "<SYN-LOT-00063>,SSD-04,2024-04-08,<SYN-OR-00063>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00064>",
+    "specimen_no": "<SYN-SPEC-00064>",
+    "or_no": "<SYN-OR-00064>",
+    "lot_no": "<SYN-LOT-00064>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00064>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00064>",
+      "cssd_drop": "<SYN-LOT-00064>,SSD-05,2024-05-09,<SYN-OR-00064>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00065>",
+    "specimen_no": "<SYN-SPEC-00065>",
+    "or_no": "<SYN-OR-00065>",
+    "lot_no": "<SYN-LOT-00065>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00065>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00065>",
+      "cssd_drop": "<SYN-LOT-00065>,SSD-06,2024-06-10,<SYN-OR-00065>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00066>",
+    "specimen_no": "<SYN-SPEC-00066>",
+    "or_no": "<SYN-OR-00066>",
+    "lot_no": "<SYN-LOT-00066>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00066>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00066>",
+      "cssd_drop": "<SYN-LOT-00066>,SSD-01,2024-07-11,<SYN-OR-00066>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00067>",
+    "specimen_no": "<SYN-SPEC-00067>",
+    "or_no": "<SYN-OR-00067>",
+    "lot_no": "<SYN-LOT-00067>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00067>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00067>",
+      "cssd_drop": "<SYN-LOT-00067>,SSD-02,2024-08-12,<SYN-OR-00067>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00068>",
+    "specimen_no": "<SYN-SPEC-00068>",
+    "or_no": "<SYN-OR-00068>",
+    "lot_no": "<SYN-LOT-00068>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00068>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00068>",
+      "cssd_drop": "<SYN-LOT-00068>,SSD-03,2024-09-13,<SYN-OR-00068>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00069>",
+    "specimen_no": "<SYN-SPEC-00069>",
+    "or_no": "<SYN-OR-00069>",
+    "lot_no": "<SYN-LOT-00069>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00069>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00069>",
+      "cssd_drop": "<SYN-LOT-00069>,SSD-04,2024-10-14,<SYN-OR-00069>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00070>",
+    "specimen_no": "<SYN-SPEC-00070>",
+    "or_no": "<SYN-OR-00070>",
+    "lot_no": "<SYN-LOT-00070>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00070>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00070>",
+      "cssd_drop": "<SYN-LOT-00070>,SSD-05,2024-11-15,<SYN-OR-00070>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00071>",
+    "specimen_no": "<SYN-SPEC-00071>",
+    "or_no": "<SYN-OR-00071>",
+    "lot_no": "<SYN-LOT-00071>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00071>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00071>",
+      "cssd_drop": "<SYN-LOT-00071>,SSD-06,2024-12-16,<SYN-OR-00071>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00072>",
+    "specimen_no": "<SYN-SPEC-00072>",
+    "or_no": "<SYN-OR-00072>",
+    "lot_no": "<SYN-LOT-00072>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00072>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00072>",
+      "cssd_drop": "<SYN-LOT-00072>,SSD-01,2024-01-17,<SYN-OR-00072>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00073>",
+    "specimen_no": "<SYN-SPEC-00073>",
+    "or_no": "<SYN-OR-00073>",
+    "lot_no": "<SYN-LOT-00073>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00073>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00073>",
+      "cssd_drop": "<SYN-LOT-00073>,SSD-02,2024-02-18,<SYN-OR-00073>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00074>",
+    "specimen_no": "<SYN-SPEC-00074>",
+    "or_no": "<SYN-OR-00074>",
+    "lot_no": "<SYN-LOT-00074>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00074>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00074>",
+      "cssd_drop": "<SYN-LOT-00074>,SSD-03,2024-03-19,<SYN-OR-00074>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00075>",
+    "specimen_no": "<SYN-SPEC-00075>",
+    "or_no": "<SYN-OR-00075>",
+    "lot_no": "<SYN-LOT-00075>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00075>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00075>",
+      "cssd_drop": "<SYN-LOT-00075>,SSD-04,2024-04-20,<SYN-OR-00075>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00076>",
+    "specimen_no": "<SYN-SPEC-00076>",
+    "or_no": "<SYN-OR-00076>",
+    "lot_no": "<SYN-LOT-00076>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00076>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00076>",
+      "cssd_drop": "<SYN-LOT-00076>,SSD-05,2024-05-21,<SYN-OR-00076>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00077>",
+    "specimen_no": "<SYN-SPEC-00077>",
+    "or_no": "<SYN-OR-00077>",
+    "lot_no": "<SYN-LOT-00077>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00077>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00077>",
+      "cssd_drop": "<SYN-LOT-00077>,SSD-06,2024-06-22,<SYN-OR-00077>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00078>",
+    "specimen_no": "<SYN-SPEC-00078>",
+    "or_no": "<SYN-OR-00078>",
+    "lot_no": "<SYN-LOT-00078>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00078>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00078>",
+      "cssd_drop": "<SYN-LOT-00078>,SSD-01,2024-07-23,<SYN-OR-00078>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00079>",
+    "specimen_no": "<SYN-SPEC-00079>",
+    "or_no": "<SYN-OR-00079>",
+    "lot_no": "<SYN-LOT-00079>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00079>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00079>",
+      "cssd_drop": "<SYN-LOT-00079>,SSD-02,2024-08-24,<SYN-OR-00079>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00080>",
+    "specimen_no": "<SYN-SPEC-00080>",
+    "or_no": "<SYN-OR-00080>",
+    "lot_no": "<SYN-LOT-00080>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00080>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00080>",
+      "cssd_drop": "<SYN-LOT-00080>,SSD-03,2024-09-25,<SYN-OR-00080>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00081>",
+    "specimen_no": "<SYN-SPEC-00081>",
+    "or_no": "<SYN-OR-00081>",
+    "lot_no": "<SYN-LOT-00081>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00081>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00081>",
+      "cssd_drop": "<SYN-LOT-00081>,SSD-04,2024-10-26,<SYN-OR-00081>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00082>",
+    "specimen_no": "<SYN-SPEC-00082>",
+    "or_no": "<SYN-OR-00082>",
+    "lot_no": "<SYN-LOT-00082>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00082>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00082>",
+      "cssd_drop": "<SYN-LOT-00082>,SSD-05,2024-11-27,<SYN-OR-00082>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00083>",
+    "specimen_no": "<SYN-SPEC-00083>",
+    "or_no": "<SYN-OR-00083>",
+    "lot_no": "<SYN-LOT-00083>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00083>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00083>",
+      "cssd_drop": "<SYN-LOT-00083>,SSD-06,2024-12-28,<SYN-OR-00083>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00084>",
+    "specimen_no": "<SYN-SPEC-00084>",
+    "or_no": "<SYN-OR-00084>",
+    "lot_no": "<SYN-LOT-00084>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00084>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00084>",
+      "cssd_drop": "<SYN-LOT-00084>,SSD-01,2024-01-01,<SYN-OR-00084>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00085>",
+    "specimen_no": "<SYN-SPEC-00085>",
+    "or_no": "<SYN-OR-00085>",
+    "lot_no": "<SYN-LOT-00085>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00085>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00085>",
+      "cssd_drop": "<SYN-LOT-00085>,SSD-02,2024-02-02,<SYN-OR-00085>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00086>",
+    "specimen_no": "<SYN-SPEC-00086>",
+    "or_no": "<SYN-OR-00086>",
+    "lot_no": "<SYN-LOT-00086>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00086>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00086>",
+      "cssd_drop": "<SYN-LOT-00086>,SSD-03,2024-03-03,<SYN-OR-00086>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00087>",
+    "specimen_no": "<SYN-SPEC-00087>",
+    "or_no": "<SYN-OR-00087>",
+    "lot_no": "<SYN-LOT-00087>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00087>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00087>",
+      "cssd_drop": "<SYN-LOT-00087>,SSD-04,2024-04-04,<SYN-OR-00087>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00088>",
+    "specimen_no": "<SYN-SPEC-00088>",
+    "or_no": "<SYN-OR-00088>",
+    "lot_no": "<SYN-LOT-00088>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00088>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00088>",
+      "cssd_drop": "<SYN-LOT-00088>,SSD-05,2024-05-05,<SYN-OR-00088>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00089>",
+    "specimen_no": "<SYN-SPEC-00089>",
+    "or_no": "<SYN-OR-00089>",
+    "lot_no": "<SYN-LOT-00089>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00089>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00089>",
+      "cssd_drop": "<SYN-LOT-00089>,SSD-06,2024-06-06,<SYN-OR-00089>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00090>",
+    "specimen_no": "<SYN-SPEC-00090>",
+    "or_no": "<SYN-OR-00090>",
+    "lot_no": "<SYN-LOT-00090>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00090>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00090>",
+      "cssd_drop": "<SYN-LOT-00090>,SSD-01,2024-07-07,<SYN-OR-00090>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00091>",
+    "specimen_no": "<SYN-SPEC-00091>",
+    "or_no": "<SYN-OR-00091>",
+    "lot_no": "<SYN-LOT-00091>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00091>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00091>",
+      "cssd_drop": "<SYN-LOT-00091>,SSD-02,2024-08-08,<SYN-OR-00091>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00092>",
+    "specimen_no": "<SYN-SPEC-00092>",
+    "or_no": "<SYN-OR-00092>",
+    "lot_no": "<SYN-LOT-00092>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00092>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00092>",
+      "cssd_drop": "<SYN-LOT-00092>,SSD-03,2024-09-09,<SYN-OR-00092>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00093>",
+    "specimen_no": "<SYN-SPEC-00093>",
+    "or_no": "<SYN-OR-00093>",
+    "lot_no": "<SYN-LOT-00093>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00093>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00093>",
+      "cssd_drop": "<SYN-LOT-00093>,SSD-04,2024-10-10,<SYN-OR-00093>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00094>",
+    "specimen_no": "<SYN-SPEC-00094>",
+    "or_no": "<SYN-OR-00094>",
+    "lot_no": "<SYN-LOT-00094>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00094>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00094>",
+      "cssd_drop": "<SYN-LOT-00094>,SSD-05,2024-11-11,<SYN-OR-00094>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00095>",
+    "specimen_no": "<SYN-SPEC-00095>",
+    "or_no": "<SYN-OR-00095>",
+    "lot_no": "<SYN-LOT-00095>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00095>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00095>",
+      "cssd_drop": "<SYN-LOT-00095>,SSD-06,2024-12-12,<SYN-OR-00095>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00096>",
+    "specimen_no": "<SYN-SPEC-00096>",
+    "or_no": "<SYN-OR-00096>",
+    "lot_no": "<SYN-LOT-00096>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00096>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00096>",
+      "cssd_drop": "<SYN-LOT-00096>,SSD-01,2024-01-13,<SYN-OR-00096>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00097>",
+    "specimen_no": "<SYN-SPEC-00097>",
+    "or_no": "<SYN-OR-00097>",
+    "lot_no": "<SYN-LOT-00097>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00097>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00097>",
+      "cssd_drop": "<SYN-LOT-00097>,SSD-02,2024-02-14,<SYN-OR-00097>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00098>",
+    "specimen_no": "<SYN-SPEC-00098>",
+    "or_no": "<SYN-OR-00098>",
+    "lot_no": "<SYN-LOT-00098>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00098>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00098>",
+      "cssd_drop": "<SYN-LOT-00098>,SSD-03,2024-03-15,<SYN-OR-00098>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00099>",
+    "specimen_no": "<SYN-SPEC-00099>",
+    "or_no": "<SYN-OR-00099>",
+    "lot_no": "<SYN-LOT-00099>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00099>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00099>",
+      "cssd_drop": "<SYN-LOT-00099>,SSD-04,2024-04-16,<SYN-OR-00099>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00100>",
+    "specimen_no": "<SYN-SPEC-00100>",
+    "or_no": "<SYN-OR-00100>",
+    "lot_no": "<SYN-LOT-00100>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00100>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00100>",
+      "cssd_drop": "<SYN-LOT-00100>,SSD-05,2024-05-17,<SYN-OR-00100>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00101>",
+    "specimen_no": "<SYN-SPEC-00101>",
+    "or_no": "<SYN-OR-00101>",
+    "lot_no": "<SYN-LOT-00101>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00101>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00101>",
+      "cssd_drop": "<SYN-LOT-00101>,SSD-06,2024-06-18,<SYN-OR-00101>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00102>",
+    "specimen_no": "<SYN-SPEC-00102>",
+    "or_no": "<SYN-OR-00102>",
+    "lot_no": "<SYN-LOT-00102>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00102>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00102>",
+      "cssd_drop": "<SYN-LOT-00102>,SSD-01,2024-07-19,<SYN-OR-00102>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00103>",
+    "specimen_no": "<SYN-SPEC-00103>",
+    "or_no": "<SYN-OR-00103>",
+    "lot_no": "<SYN-LOT-00103>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00103>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00103>",
+      "cssd_drop": "<SYN-LOT-00103>,SSD-02,2024-08-20,<SYN-OR-00103>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00104>",
+    "specimen_no": "<SYN-SPEC-00104>",
+    "or_no": "<SYN-OR-00104>",
+    "lot_no": "<SYN-LOT-00104>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00104>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00104>",
+      "cssd_drop": "<SYN-LOT-00104>,SSD-03,2024-09-21,<SYN-OR-00104>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00105>",
+    "specimen_no": "<SYN-SPEC-00105>",
+    "or_no": "<SYN-OR-00105>",
+    "lot_no": "<SYN-LOT-00105>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00105>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00105>",
+      "cssd_drop": "<SYN-LOT-00105>,SSD-04,2024-10-22,<SYN-OR-00105>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00106>",
+    "specimen_no": "<SYN-SPEC-00106>",
+    "or_no": "<SYN-OR-00106>",
+    "lot_no": "<SYN-LOT-00106>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00106>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00106>",
+      "cssd_drop": "<SYN-LOT-00106>,SSD-05,2024-11-23,<SYN-OR-00106>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00107>",
+    "specimen_no": "<SYN-SPEC-00107>",
+    "or_no": "<SYN-OR-00107>",
+    "lot_no": "<SYN-LOT-00107>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00107>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00107>",
+      "cssd_drop": "<SYN-LOT-00107>,SSD-06,2024-12-24,<SYN-OR-00107>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00108>",
+    "specimen_no": "<SYN-SPEC-00108>",
+    "or_no": "<SYN-OR-00108>",
+    "lot_no": "<SYN-LOT-00108>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00108>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00108>",
+      "cssd_drop": "<SYN-LOT-00108>,SSD-01,2024-01-25,<SYN-OR-00108>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00109>",
+    "specimen_no": "<SYN-SPEC-00109>",
+    "or_no": "<SYN-OR-00109>",
+    "lot_no": "<SYN-LOT-00109>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00109>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00109>",
+      "cssd_drop": "<SYN-LOT-00109>,SSD-02,2024-02-26,<SYN-OR-00109>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00110>",
+    "specimen_no": "<SYN-SPEC-00110>",
+    "or_no": "<SYN-OR-00110>",
+    "lot_no": "<SYN-LOT-00110>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00110>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00110>",
+      "cssd_drop": "<SYN-LOT-00110>,SSD-03,2024-03-27,<SYN-OR-00110>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00111>",
+    "specimen_no": "<SYN-SPEC-00111>",
+    "or_no": "<SYN-OR-00111>",
+    "lot_no": "<SYN-LOT-00111>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00111>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00111>",
+      "cssd_drop": "<SYN-LOT-00111>,SSD-04,2024-04-28,<SYN-OR-00111>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00112>",
+    "specimen_no": "<SYN-SPEC-00112>",
+    "or_no": "<SYN-OR-00112>",
+    "lot_no": "<SYN-LOT-00112>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00112>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00112>",
+      "cssd_drop": "<SYN-LOT-00112>,SSD-05,2024-05-01,<SYN-OR-00112>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00113>",
+    "specimen_no": "<SYN-SPEC-00113>",
+    "or_no": "<SYN-OR-00113>",
+    "lot_no": "<SYN-LOT-00113>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00113>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00113>",
+      "cssd_drop": "<SYN-LOT-00113>,SSD-06,2024-06-02,<SYN-OR-00113>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00114>",
+    "specimen_no": "<SYN-SPEC-00114>",
+    "or_no": "<SYN-OR-00114>",
+    "lot_no": "<SYN-LOT-00114>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00114>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00114>",
+      "cssd_drop": "<SYN-LOT-00114>,SSD-01,2024-07-03,<SYN-OR-00114>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00115>",
+    "specimen_no": "<SYN-SPEC-00115>",
+    "or_no": "<SYN-OR-00115>",
+    "lot_no": "<SYN-LOT-00115>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00115>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00115>",
+      "cssd_drop": "<SYN-LOT-00115>,SSD-02,2024-08-04,<SYN-OR-00115>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00116>",
+    "specimen_no": "<SYN-SPEC-00116>",
+    "or_no": "<SYN-OR-00116>",
+    "lot_no": "<SYN-LOT-00116>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00116>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00116>",
+      "cssd_drop": "<SYN-LOT-00116>,SSD-03,2024-09-05,<SYN-OR-00116>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00117>",
+    "specimen_no": "<SYN-SPEC-00117>",
+    "or_no": "<SYN-OR-00117>",
+    "lot_no": "<SYN-LOT-00117>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00117>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00117>",
+      "cssd_drop": "<SYN-LOT-00117>,SSD-04,2024-10-06,<SYN-OR-00117>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00118>",
+    "specimen_no": "<SYN-SPEC-00118>",
+    "or_no": "<SYN-OR-00118>",
+    "lot_no": "<SYN-LOT-00118>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00118>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00118>",
+      "cssd_drop": "<SYN-LOT-00118>,SSD-05,2024-11-07,<SYN-OR-00118>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00119>",
+    "specimen_no": "<SYN-SPEC-00119>",
+    "or_no": "<SYN-OR-00119>",
+    "lot_no": "<SYN-LOT-00119>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00119>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00119>",
+      "cssd_drop": "<SYN-LOT-00119>,SSD-06,2024-12-08,<SYN-OR-00119>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00120>",
+    "specimen_no": "<SYN-SPEC-00120>",
+    "or_no": "<SYN-OR-00120>",
+    "lot_no": "<SYN-LOT-00120>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00120>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00120>",
+      "cssd_drop": "<SYN-LOT-00120>,SSD-01,2024-01-09,<SYN-OR-00120>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00121>",
+    "specimen_no": "<SYN-SPEC-00121>",
+    "or_no": "<SYN-OR-00121>",
+    "lot_no": "<SYN-LOT-00121>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00121>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00121>",
+      "cssd_drop": "<SYN-LOT-00121>,SSD-02,2024-02-10,<SYN-OR-00121>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00122>",
+    "specimen_no": "<SYN-SPEC-00122>",
+    "or_no": "<SYN-OR-00122>",
+    "lot_no": "<SYN-LOT-00122>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00122>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00122>",
+      "cssd_drop": "<SYN-LOT-00122>,SSD-03,2024-03-11,<SYN-OR-00122>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00123>",
+    "specimen_no": "<SYN-SPEC-00123>",
+    "or_no": "<SYN-OR-00123>",
+    "lot_no": "<SYN-LOT-00123>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00123>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00123>",
+      "cssd_drop": "<SYN-LOT-00123>,SSD-04,2024-04-12,<SYN-OR-00123>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00124>",
+    "specimen_no": "<SYN-SPEC-00124>",
+    "or_no": "<SYN-OR-00124>",
+    "lot_no": "<SYN-LOT-00124>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00124>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00124>",
+      "cssd_drop": "<SYN-LOT-00124>,SSD-05,2024-05-13,<SYN-OR-00124>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00125>",
+    "specimen_no": "<SYN-SPEC-00125>",
+    "or_no": "<SYN-OR-00125>",
+    "lot_no": "<SYN-LOT-00125>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00125>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00125>",
+      "cssd_drop": "<SYN-LOT-00125>,SSD-06,2024-06-14,<SYN-OR-00125>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00126>",
+    "specimen_no": "<SYN-SPEC-00126>",
+    "or_no": "<SYN-OR-00126>",
+    "lot_no": "<SYN-LOT-00126>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00126>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00126>",
+      "cssd_drop": "<SYN-LOT-00126>,SSD-01,2024-07-15,<SYN-OR-00126>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00127>",
+    "specimen_no": "<SYN-SPEC-00127>",
+    "or_no": "<SYN-OR-00127>",
+    "lot_no": "<SYN-LOT-00127>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00127>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00127>",
+      "cssd_drop": "<SYN-LOT-00127>,SSD-02,2024-08-16,<SYN-OR-00127>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00128>",
+    "specimen_no": "<SYN-SPEC-00128>",
+    "or_no": "<SYN-OR-00128>",
+    "lot_no": "<SYN-LOT-00128>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00128>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00128>",
+      "cssd_drop": "<SYN-LOT-00128>,SSD-03,2024-09-17,<SYN-OR-00128>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00129>",
+    "specimen_no": "<SYN-SPEC-00129>",
+    "or_no": "<SYN-OR-00129>",
+    "lot_no": "<SYN-LOT-00129>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00129>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00129>",
+      "cssd_drop": "<SYN-LOT-00129>,SSD-04,2024-10-18,<SYN-OR-00129>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00130>",
+    "specimen_no": "<SYN-SPEC-00130>",
+    "or_no": "<SYN-OR-00130>",
+    "lot_no": "<SYN-LOT-00130>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00130>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00130>",
+      "cssd_drop": "<SYN-LOT-00130>,SSD-05,2024-11-19,<SYN-OR-00130>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00131>",
+    "specimen_no": "<SYN-SPEC-00131>",
+    "or_no": "<SYN-OR-00131>",
+    "lot_no": "<SYN-LOT-00131>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00131>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00131>",
+      "cssd_drop": "<SYN-LOT-00131>,SSD-06,2024-12-20,<SYN-OR-00131>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00132>",
+    "specimen_no": "<SYN-SPEC-00132>",
+    "or_no": "<SYN-OR-00132>",
+    "lot_no": "<SYN-LOT-00132>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00132>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00132>",
+      "cssd_drop": "<SYN-LOT-00132>,SSD-01,2024-01-21,<SYN-OR-00132>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00133>",
+    "specimen_no": "<SYN-SPEC-00133>",
+    "or_no": "<SYN-OR-00133>",
+    "lot_no": "<SYN-LOT-00133>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00133>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00133>",
+      "cssd_drop": "<SYN-LOT-00133>,SSD-02,2024-02-22,<SYN-OR-00133>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00134>",
+    "specimen_no": "<SYN-SPEC-00134>",
+    "or_no": "<SYN-OR-00134>",
+    "lot_no": "<SYN-LOT-00134>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00134>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00134>",
+      "cssd_drop": "<SYN-LOT-00134>,SSD-03,2024-03-23,<SYN-OR-00134>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00135>",
+    "specimen_no": "<SYN-SPEC-00135>",
+    "or_no": "<SYN-OR-00135>",
+    "lot_no": "<SYN-LOT-00135>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00135>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00135>",
+      "cssd_drop": "<SYN-LOT-00135>,SSD-04,2024-04-24,<SYN-OR-00135>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00136>",
+    "specimen_no": "<SYN-SPEC-00136>",
+    "or_no": "<SYN-OR-00136>",
+    "lot_no": "<SYN-LOT-00136>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00136>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00136>",
+      "cssd_drop": "<SYN-LOT-00136>,SSD-05,2024-05-25,<SYN-OR-00136>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00137>",
+    "specimen_no": "<SYN-SPEC-00137>",
+    "or_no": "<SYN-OR-00137>",
+    "lot_no": "<SYN-LOT-00137>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00137>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00137>",
+      "cssd_drop": "<SYN-LOT-00137>,SSD-06,2024-06-26,<SYN-OR-00137>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00138>",
+    "specimen_no": "<SYN-SPEC-00138>",
+    "or_no": "<SYN-OR-00138>",
+    "lot_no": "<SYN-LOT-00138>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00138>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00138>",
+      "cssd_drop": "<SYN-LOT-00138>,SSD-01,2024-07-27,<SYN-OR-00138>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00139>",
+    "specimen_no": "<SYN-SPEC-00139>",
+    "or_no": "<SYN-OR-00139>",
+    "lot_no": "<SYN-LOT-00139>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00139>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00139>",
+      "cssd_drop": "<SYN-LOT-00139>,SSD-02,2024-08-28,<SYN-OR-00139>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00140>",
+    "specimen_no": "<SYN-SPEC-00140>",
+    "or_no": "<SYN-OR-00140>",
+    "lot_no": "<SYN-LOT-00140>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00140>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00140>",
+      "cssd_drop": "<SYN-LOT-00140>,SSD-03,2024-09-01,<SYN-OR-00140>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00141>",
+    "specimen_no": "<SYN-SPEC-00141>",
+    "or_no": "<SYN-OR-00141>",
+    "lot_no": "<SYN-LOT-00141>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00141>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00141>",
+      "cssd_drop": "<SYN-LOT-00141>,SSD-04,2024-10-02,<SYN-OR-00141>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00142>",
+    "specimen_no": "<SYN-SPEC-00142>",
+    "or_no": "<SYN-OR-00142>",
+    "lot_no": "<SYN-LOT-00142>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00142>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00142>",
+      "cssd_drop": "<SYN-LOT-00142>,SSD-05,2024-11-03,<SYN-OR-00142>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00143>",
+    "specimen_no": "<SYN-SPEC-00143>",
+    "or_no": "<SYN-OR-00143>",
+    "lot_no": "<SYN-LOT-00143>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00143>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00143>",
+      "cssd_drop": "<SYN-LOT-00143>,SSD-06,2024-12-04,<SYN-OR-00143>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00144>",
+    "specimen_no": "<SYN-SPEC-00144>",
+    "or_no": "<SYN-OR-00144>",
+    "lot_no": "<SYN-LOT-00144>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00144>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00144>",
+      "cssd_drop": "<SYN-LOT-00144>,SSD-01,2024-01-05,<SYN-OR-00144>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00145>",
+    "specimen_no": "<SYN-SPEC-00145>",
+    "or_no": "<SYN-OR-00145>",
+    "lot_no": "<SYN-LOT-00145>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00145>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00145>",
+      "cssd_drop": "<SYN-LOT-00145>,SSD-02,2024-02-06,<SYN-OR-00145>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00146>",
+    "specimen_no": "<SYN-SPEC-00146>",
+    "or_no": "<SYN-OR-00146>",
+    "lot_no": "<SYN-LOT-00146>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00146>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00146>",
+      "cssd_drop": "<SYN-LOT-00146>,SSD-03,2024-03-07,<SYN-OR-00146>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00147>",
+    "specimen_no": "<SYN-SPEC-00147>",
+    "or_no": "<SYN-OR-00147>",
+    "lot_no": "<SYN-LOT-00147>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00147>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00147>",
+      "cssd_drop": "<SYN-LOT-00147>,SSD-04,2024-04-08,<SYN-OR-00147>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00148>",
+    "specimen_no": "<SYN-SPEC-00148>",
+    "or_no": "<SYN-OR-00148>",
+    "lot_no": "<SYN-LOT-00148>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00148>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00148>",
+      "cssd_drop": "<SYN-LOT-00148>,SSD-05,2024-05-09,<SYN-OR-00148>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00149>",
+    "specimen_no": "<SYN-SPEC-00149>",
+    "or_no": "<SYN-OR-00149>",
+    "lot_no": "<SYN-LOT-00149>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00149>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00149>",
+      "cssd_drop": "<SYN-LOT-00149>,SSD-06,2024-06-10,<SYN-OR-00149>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00150>",
+    "specimen_no": "<SYN-SPEC-00150>",
+    "or_no": "<SYN-OR-00150>",
+    "lot_no": "<SYN-LOT-00150>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00150>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00150>",
+      "cssd_drop": "<SYN-LOT-00150>,SSD-01,2024-07-11,<SYN-OR-00150>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00151>",
+    "specimen_no": "<SYN-SPEC-00151>",
+    "or_no": "<SYN-OR-00151>",
+    "lot_no": "<SYN-LOT-00151>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00151>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00151>",
+      "cssd_drop": "<SYN-LOT-00151>,SSD-02,2024-08-12,<SYN-OR-00151>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00152>",
+    "specimen_no": "<SYN-SPEC-00152>",
+    "or_no": "<SYN-OR-00152>",
+    "lot_no": "<SYN-LOT-00152>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00152>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00152>",
+      "cssd_drop": "<SYN-LOT-00152>,SSD-03,2024-09-13,<SYN-OR-00152>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00153>",
+    "specimen_no": "<SYN-SPEC-00153>",
+    "or_no": "<SYN-OR-00153>",
+    "lot_no": "<SYN-LOT-00153>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00153>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00153>",
+      "cssd_drop": "<SYN-LOT-00153>,SSD-04,2024-10-14,<SYN-OR-00153>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00154>",
+    "specimen_no": "<SYN-SPEC-00154>",
+    "or_no": "<SYN-OR-00154>",
+    "lot_no": "<SYN-LOT-00154>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00154>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00154>",
+      "cssd_drop": "<SYN-LOT-00154>,SSD-05,2024-11-15,<SYN-OR-00154>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00155>",
+    "specimen_no": "<SYN-SPEC-00155>",
+    "or_no": "<SYN-OR-00155>",
+    "lot_no": "<SYN-LOT-00155>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00155>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00155>",
+      "cssd_drop": "<SYN-LOT-00155>,SSD-06,2024-12-16,<SYN-OR-00155>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00156>",
+    "specimen_no": "<SYN-SPEC-00156>",
+    "or_no": "<SYN-OR-00156>",
+    "lot_no": "<SYN-LOT-00156>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00156>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00156>",
+      "cssd_drop": "<SYN-LOT-00156>,SSD-01,2024-01-17,<SYN-OR-00156>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00157>",
+    "specimen_no": "<SYN-SPEC-00157>",
+    "or_no": "<SYN-OR-00157>",
+    "lot_no": "<SYN-LOT-00157>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00157>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00157>",
+      "cssd_drop": "<SYN-LOT-00157>,SSD-02,2024-02-18,<SYN-OR-00157>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00158>",
+    "specimen_no": "<SYN-SPEC-00158>",
+    "or_no": "<SYN-OR-00158>",
+    "lot_no": "<SYN-LOT-00158>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00158>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00158>",
+      "cssd_drop": "<SYN-LOT-00158>,SSD-03,2024-03-19,<SYN-OR-00158>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00159>",
+    "specimen_no": "<SYN-SPEC-00159>",
+    "or_no": "<SYN-OR-00159>",
+    "lot_no": "<SYN-LOT-00159>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00159>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00159>",
+      "cssd_drop": "<SYN-LOT-00159>,SSD-04,2024-04-20,<SYN-OR-00159>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00160>",
+    "specimen_no": "<SYN-SPEC-00160>",
+    "or_no": "<SYN-OR-00160>",
+    "lot_no": "<SYN-LOT-00160>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00160>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00160>",
+      "cssd_drop": "<SYN-LOT-00160>,SSD-05,2024-05-21,<SYN-OR-00160>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00161>",
+    "specimen_no": "<SYN-SPEC-00161>",
+    "or_no": "<SYN-OR-00161>",
+    "lot_no": "<SYN-LOT-00161>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00161>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00161>",
+      "cssd_drop": "<SYN-LOT-00161>,SSD-06,2024-06-22,<SYN-OR-00161>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00162>",
+    "specimen_no": "<SYN-SPEC-00162>",
+    "or_no": "<SYN-OR-00162>",
+    "lot_no": "<SYN-LOT-00162>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00162>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00162>",
+      "cssd_drop": "<SYN-LOT-00162>,SSD-01,2024-07-23,<SYN-OR-00162>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00163>",
+    "specimen_no": "<SYN-SPEC-00163>",
+    "or_no": "<SYN-OR-00163>",
+    "lot_no": "<SYN-LOT-00163>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00163>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00163>",
+      "cssd_drop": "<SYN-LOT-00163>,SSD-02,2024-08-24,<SYN-OR-00163>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00164>",
+    "specimen_no": "<SYN-SPEC-00164>",
+    "or_no": "<SYN-OR-00164>",
+    "lot_no": "<SYN-LOT-00164>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00164>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00164>",
+      "cssd_drop": "<SYN-LOT-00164>,SSD-03,2024-09-25,<SYN-OR-00164>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00165>",
+    "specimen_no": "<SYN-SPEC-00165>",
+    "or_no": "<SYN-OR-00165>",
+    "lot_no": "<SYN-LOT-00165>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00165>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00165>",
+      "cssd_drop": "<SYN-LOT-00165>,SSD-04,2024-10-26,<SYN-OR-00165>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00166>",
+    "specimen_no": "<SYN-SPEC-00166>",
+    "or_no": "<SYN-OR-00166>",
+    "lot_no": "<SYN-LOT-00166>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00166>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00166>",
+      "cssd_drop": "<SYN-LOT-00166>,SSD-05,2024-11-27,<SYN-OR-00166>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00167>",
+    "specimen_no": "<SYN-SPEC-00167>",
+    "or_no": "<SYN-OR-00167>",
+    "lot_no": "<SYN-LOT-00167>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00167>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00167>",
+      "cssd_drop": "<SYN-LOT-00167>,SSD-06,2024-12-28,<SYN-OR-00167>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00168>",
+    "specimen_no": "<SYN-SPEC-00168>",
+    "or_no": "<SYN-OR-00168>",
+    "lot_no": "<SYN-LOT-00168>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00168>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00168>",
+      "cssd_drop": "<SYN-LOT-00168>,SSD-01,2024-01-01,<SYN-OR-00168>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00169>",
+    "specimen_no": "<SYN-SPEC-00169>",
+    "or_no": "<SYN-OR-00169>",
+    "lot_no": "<SYN-LOT-00169>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00169>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00169>",
+      "cssd_drop": "<SYN-LOT-00169>,SSD-02,2024-02-02,<SYN-OR-00169>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00170>",
+    "specimen_no": "<SYN-SPEC-00170>",
+    "or_no": "<SYN-OR-00170>",
+    "lot_no": "<SYN-LOT-00170>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00170>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00170>",
+      "cssd_drop": "<SYN-LOT-00170>,SSD-03,2024-03-03,<SYN-OR-00170>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00171>",
+    "specimen_no": "<SYN-SPEC-00171>",
+    "or_no": "<SYN-OR-00171>",
+    "lot_no": "<SYN-LOT-00171>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00171>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00171>",
+      "cssd_drop": "<SYN-LOT-00171>,SSD-04,2024-04-04,<SYN-OR-00171>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00172>",
+    "specimen_no": "<SYN-SPEC-00172>",
+    "or_no": "<SYN-OR-00172>",
+    "lot_no": "<SYN-LOT-00172>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00172>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00172>",
+      "cssd_drop": "<SYN-LOT-00172>,SSD-05,2024-05-05,<SYN-OR-00172>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00173>",
+    "specimen_no": "<SYN-SPEC-00173>",
+    "or_no": "<SYN-OR-00173>",
+    "lot_no": "<SYN-LOT-00173>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-06",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00173>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00173>",
+      "cssd_drop": "<SYN-LOT-00173>,SSD-06,2024-06-06,<SYN-OR-00173>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00174>",
+    "specimen_no": "<SYN-SPEC-00174>",
+    "or_no": "<SYN-OR-00174>",
+    "lot_no": "<SYN-LOT-00174>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-07",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00174>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00174>",
+      "cssd_drop": "<SYN-LOT-00174>,SSD-01,2024-07-07,<SYN-OR-00174>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00175>",
+    "specimen_no": "<SYN-SPEC-00175>",
+    "or_no": "<SYN-OR-00175>",
+    "lot_no": "<SYN-LOT-00175>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-08",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00175>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00175>",
+      "cssd_drop": "<SYN-LOT-00175>,SSD-02,2024-08-08,<SYN-OR-00175>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00176>",
+    "specimen_no": "<SYN-SPEC-00176>",
+    "or_no": "<SYN-OR-00176>",
+    "lot_no": "<SYN-LOT-00176>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-09",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00176>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00176>",
+      "cssd_drop": "<SYN-LOT-00176>,SSD-03,2024-09-09,<SYN-OR-00176>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00177>",
+    "specimen_no": "<SYN-SPEC-00177>",
+    "or_no": "<SYN-OR-00177>",
+    "lot_no": "<SYN-LOT-00177>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-10",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00177>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00177>",
+      "cssd_drop": "<SYN-LOT-00177>,SSD-04,2024-10-10,<SYN-OR-00177>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00178>",
+    "specimen_no": "<SYN-SPEC-00178>",
+    "or_no": "<SYN-OR-00178>",
+    "lot_no": "<SYN-LOT-00178>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-11",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00178>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00178>",
+      "cssd_drop": "<SYN-LOT-00178>,SSD-05,2024-11-11,<SYN-OR-00178>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00179>",
+    "specimen_no": "<SYN-SPEC-00179>",
+    "or_no": "<SYN-OR-00179>",
+    "lot_no": "<SYN-LOT-00179>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-12",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00179>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00179>",
+      "cssd_drop": "<SYN-LOT-00179>,SSD-06,2024-12-12,<SYN-OR-00179>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00180>",
+    "specimen_no": "<SYN-SPEC-00180>",
+    "or_no": "<SYN-OR-00180>",
+    "lot_no": "<SYN-LOT-00180>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-13",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00180>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00180>",
+      "cssd_drop": "<SYN-LOT-00180>,SSD-01,2024-01-13,<SYN-OR-00180>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00181>",
+    "specimen_no": "<SYN-SPEC-00181>",
+    "or_no": "<SYN-OR-00181>",
+    "lot_no": "<SYN-LOT-00181>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-14",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00181>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00181>",
+      "cssd_drop": "<SYN-LOT-00181>,SSD-02,2024-02-14,<SYN-OR-00181>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00182>",
+    "specimen_no": "<SYN-SPEC-00182>",
+    "or_no": "<SYN-OR-00182>",
+    "lot_no": "<SYN-LOT-00182>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-15",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00182>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00182>",
+      "cssd_drop": "<SYN-LOT-00182>,SSD-03,2024-03-15,<SYN-OR-00182>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00183>",
+    "specimen_no": "<SYN-SPEC-00183>",
+    "or_no": "<SYN-OR-00183>",
+    "lot_no": "<SYN-LOT-00183>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-16",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00183>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00183>",
+      "cssd_drop": "<SYN-LOT-00183>,SSD-04,2024-04-16,<SYN-OR-00183>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00184>",
+    "specimen_no": "<SYN-SPEC-00184>",
+    "or_no": "<SYN-OR-00184>",
+    "lot_no": "<SYN-LOT-00184>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-17",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00184>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00184>",
+      "cssd_drop": "<SYN-LOT-00184>,SSD-05,2024-05-17,<SYN-OR-00184>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00185>",
+    "specimen_no": "<SYN-SPEC-00185>",
+    "or_no": "<SYN-OR-00185>",
+    "lot_no": "<SYN-LOT-00185>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-18",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00185>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00185>",
+      "cssd_drop": "<SYN-LOT-00185>,SSD-06,2024-06-18,<SYN-OR-00185>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00186>",
+    "specimen_no": "<SYN-SPEC-00186>",
+    "or_no": "<SYN-OR-00186>",
+    "lot_no": "<SYN-LOT-00186>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-19",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00186>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00186>",
+      "cssd_drop": "<SYN-LOT-00186>,SSD-01,2024-07-19,<SYN-OR-00186>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00187>",
+    "specimen_no": "<SYN-SPEC-00187>",
+    "or_no": "<SYN-OR-00187>",
+    "lot_no": "<SYN-LOT-00187>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-20",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00187>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00187>",
+      "cssd_drop": "<SYN-LOT-00187>,SSD-02,2024-08-20,<SYN-OR-00187>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00188>",
+    "specimen_no": "<SYN-SPEC-00188>",
+    "or_no": "<SYN-OR-00188>",
+    "lot_no": "<SYN-LOT-00188>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-21",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00188>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00188>",
+      "cssd_drop": "<SYN-LOT-00188>,SSD-03,2024-09-21,<SYN-OR-00188>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00189>",
+    "specimen_no": "<SYN-SPEC-00189>",
+    "or_no": "<SYN-OR-00189>",
+    "lot_no": "<SYN-LOT-00189>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-10-22",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00189>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00189>",
+      "cssd_drop": "<SYN-LOT-00189>,SSD-04,2024-10-22,<SYN-OR-00189>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00190>",
+    "specimen_no": "<SYN-SPEC-00190>",
+    "or_no": "<SYN-OR-00190>",
+    "lot_no": "<SYN-LOT-00190>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-11-23",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00190>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00190>",
+      "cssd_drop": "<SYN-LOT-00190>,SSD-05,2024-11-23,<SYN-OR-00190>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00191>",
+    "specimen_no": "<SYN-SPEC-00191>",
+    "or_no": "<SYN-OR-00191>",
+    "lot_no": "<SYN-LOT-00191>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-12-24",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00191>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00191>",
+      "cssd_drop": "<SYN-LOT-00191>,SSD-06,2024-12-24,<SYN-OR-00191>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00192>",
+    "specimen_no": "<SYN-SPEC-00192>",
+    "or_no": "<SYN-OR-00192>",
+    "lot_no": "<SYN-LOT-00192>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-01-25",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00192>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00192>",
+      "cssd_drop": "<SYN-LOT-00192>,SSD-01,2024-01-25,<SYN-OR-00192>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00193>",
+    "specimen_no": "<SYN-SPEC-00193>",
+    "or_no": "<SYN-OR-00193>",
+    "lot_no": "<SYN-LOT-00193>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-02-26",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00193>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00193>",
+      "cssd_drop": "<SYN-LOT-00193>,SSD-02,2024-02-26,<SYN-OR-00193>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00194>",
+    "specimen_no": "<SYN-SPEC-00194>",
+    "or_no": "<SYN-OR-00194>",
+    "lot_no": "<SYN-LOT-00194>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-03-27",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00194>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00194>",
+      "cssd_drop": "<SYN-LOT-00194>,SSD-03,2024-03-27,<SYN-OR-00194>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00195>",
+    "specimen_no": "<SYN-SPEC-00195>",
+    "or_no": "<SYN-OR-00195>",
+    "lot_no": "<SYN-LOT-00195>",
+    "sterilizer_id": "SSD-04",
+    "sterilize_date": "2024-04-28",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00195>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00195>",
+      "cssd_drop": "<SYN-LOT-00195>,SSD-04,2024-04-28,<SYN-OR-00195>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00196>",
+    "specimen_no": "<SYN-SPEC-00196>",
+    "or_no": "<SYN-OR-00196>",
+    "lot_no": "<SYN-LOT-00196>",
+    "sterilizer_id": "SSD-05",
+    "sterilize_date": "2024-05-01",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00196>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00196>",
+      "cssd_drop": "<SYN-LOT-00196>,SSD-05,2024-05-01,<SYN-OR-00196>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00197>",
+    "specimen_no": "<SYN-SPEC-00197>",
+    "or_no": "<SYN-OR-00197>",
+    "lot_no": "<SYN-LOT-00197>",
+    "sterilizer_id": "SSD-06",
+    "sterilize_date": "2024-06-02",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00197>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00197>",
+      "cssd_drop": "<SYN-LOT-00197>,SSD-06,2024-06-02,<SYN-OR-00197>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00198>",
+    "specimen_no": "<SYN-SPEC-00198>",
+    "or_no": "<SYN-OR-00198>",
+    "lot_no": "<SYN-LOT-00198>",
+    "sterilizer_id": "SSD-01",
+    "sterilize_date": "2024-07-03",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00198>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00198>",
+      "cssd_drop": "<SYN-LOT-00198>,SSD-01,2024-07-03,<SYN-OR-00198>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00199>",
+    "specimen_no": "<SYN-SPEC-00199>",
+    "or_no": "<SYN-OR-00199>",
+    "lot_no": "<SYN-LOT-00199>",
+    "sterilizer_id": "SSD-02",
+    "sterilize_date": "2024-08-04",
+    "pathogen": "SYN-PATHOGEN-B",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00199>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00199>",
+      "cssd_drop": "<SYN-LOT-00199>,SSD-02,2024-08-04,<SYN-OR-00199>"
+    }
+  },
+  {
+    "case_no": "<SYN-CASE-00200>",
+    "specimen_no": "<SYN-SPEC-00200>",
+    "or_no": "<SYN-OR-00200>",
+    "lot_no": "<SYN-LOT-00200>",
+    "sterilizer_id": "SSD-03",
+    "sterilize_date": "2024-09-05",
+    "pathogen": "SYN-PATHOGEN-A",
+    "form_variants": {
+      "his_sql": "SELECT * FROM V_HIS_SYN WHERE case_no = '<SYN-CASE-00200>'",
+      "lis_http": "GET /api/v1/microbiology/<SYN-SPEC-00200>",
+      "cssd_drop": "<SYN-LOT-00200>,SSD-03,2024-09-05,<SYN-OR-00200>"
+    }
+  }
+]

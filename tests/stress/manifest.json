@@ -1,0 +1,37 @@
+{
+  "generator_version": "synthetic-v1",
+  "seed": 20240301,
+  "params": {
+    "ledgerRows": 100000,
+    "orRows": 5000,
+    "equivalentFacts": 200
+  },
+  "generated_at": "fixed-seed-no-wall-clock",
+  "note": "合成数据，不参与判定准确率；来源与边界见 docs/synthetic-data.md",
+  "files": [
+    {
+      "path": "tests/stress/ledger-100k.csv",
+      "lines": 100001,
+      "bytes": 9484218,
+      "sha256": "0d8501deed8e7a2c19c4b741a1166a5b4d6732b4385d0528352b19b9bf336e44"
+    },
+    {
+      "path": "tests/stress/or-issues.csv",
+      "lines": 5001,
+      "bytes": 381722,
+      "sha256": "7b11af6e43c75e34a869b219f5b9e2b841f1dceb12abf6c0794cc18ac30880a2"
+    },
+    {
+      "path": "tests/stress/bundle-equivalent.json",
+      "lines": 2802,
+      "bytes": 97803,
+      "sha256": "a9defe674fd3a650ddf47ae72f22d628630609cb83b9cae5cf6e9fd9d510b4f2"
+    },
+    {
+      "path": "tests/stress/dirty-ledger.csv",
+      "lines": 9,
+      "bytes": 545,
+      "sha256": "cff2e3b685aa0be0f843e024d21d3ff6ad07e277d47885a9ef40dc2f5637694a"
+    }
+  ]
+}

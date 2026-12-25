@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-12-24T13:56:22.321Z",
+  "goldPassed": true,
+  "runtime": {
+    "daemon": "node dist/daemon.js",
+    "imStub": "http://127.0.0.1:51265/im/outbound",
+    "receivedCards": 4,
+    "watcherImportedRows": 3
+  },
+  "daemonStdout": "(node:4852) ExperimentalWarning: SQLite is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)",
+  "files": [
+    "docs/screenshots/01-card-full-1440.png",
+    "docs/screenshots/02-card-empty.png",
+    "docs/screenshots/03-card-error.png",
+    "docs/screenshots/04-card-loading.png",
+    "docs/screenshots/05-card-full-1440.png",
+    "docs/screenshots/05-card-full-1024.png",
+    "docs/screenshots/05-card-full-768.png",
+    "docs/screenshots/05-card-full-390.png",
+    "docs/screenshots/06-cli-session.png",
+    "docs/screenshots/07-export-report.png"
+  ]
+}

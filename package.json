@@ -1,0 +1,31 @@
+{
+  "name": "infection-trace-recall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "医院感染批次追溯与召回系统 —— 灭菌批次 ↔ 手术台次关联判定内核",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "infection-trace-recall": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/daemon.js",
+    "cli": "node dist/cli.js",
+    "test": "npm run build && vitest run",
+    "test:slice": "vitest run tests/slice",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.7.3",
+    "zod": "^3.25.76"
+  }
+}

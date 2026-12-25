@@ -1,0 +1,142 @@
+{
+  "generatedAt": "2026-12-24T13:56:07.810Z",
+  "goldVersion": "gold-70-v1",
+  "kernelVersion": "kernel-v1",
+  "humanBaseline": {
+    "method": "院感岗位按院内真实步骤估时（非现场秒表实测）",
+    "steps": [
+      {
+        "name": "翻纸质 CSSD 台账定位批号与灭菌器",
+        "minutes": 4
+      },
+      {
+        "name": "三通电话（手术室 / 消毒供应室 / 院感科）核实台次与送检",
+        "minutes": 5
+      },
+      {
+        "name": "手工核对观察窗与 WS 670 必填项并登记",
+        "minutes": 3
+      }
+    ],
+    "minutesPerCase": 12,
+    "p50Sec": 720,
+    "tenCasesMinutes": 120
+  },
+  "product": {
+    "p50Ms": 0.0025,
+    "p95Ms": 0.0171,
+    "tenCasesMedianMs": 0.0359,
+    "speedupP50": 288000000,
+    "speedupTotal": 200557103,
+    "anchorCoverage": "10/10"
+  },
+  "goldMetrics": {
+    "precision": 1,
+    "recall": 1,
+    "rejectRate": 0.17142857142857143,
+    "misclassifications": 0,
+    "passed": true
+  },
+  "rows": [
+    {
+      "case_id": "GLD-001",
+      "category": "positive",
+      "human_estimate_sec": 720,
+      "product_ms": 0.37,
+      "verdict": "linked",
+      "rule": "R1+R2+R3",
+      "anchor": "<CSSD-LEDGER>:2",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-002",
+      "category": "positive",
+      "human_estimate_sec": 720,
+      "product_ms": 0.08,
+      "verdict": "linked",
+      "rule": "R1+R2+R3",
+      "anchor": "<CSSD-LEDGER>:3",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-003",
+      "category": "positive",
+      "human_estimate_sec": 720,
+      "product_ms": 0.04,
+      "verdict": "linked",
+      "rule": "R1+R2+R3",
+      "anchor": "<CSSD-LEDGER>:4",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-004",
+      "category": "positive",
+      "human_estimate_sec": 720,
+      "product_ms": 0.02,
+      "verdict": "linked",
+      "rule": "R1+R2+R3",
+      "anchor": "<CSSD-LEDGER>:5",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-005",
+      "category": "positive",
+      "human_estimate_sec": 720,
+      "product_ms": 0.07,
+      "verdict": "linked",
+      "rule": "R1+R2+R3",
+      "anchor": "<CSSD-LEDGER>:6",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-031",
+      "category": "pathogen_missing",
+      "human_estimate_sec": 720,
+      "product_ms": 0.02,
+      "verdict": "unlinked",
+      "rule": "R1",
+      "anchor": "<CSSD-LEDGER>:7",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-032",
+      "category": "pathogen_missing",
+      "human_estimate_sec": 720,
+      "product_ms": 0.03,
+      "verdict": "unlinked",
+      "rule": "R1",
+      "anchor": "<CSSD-LEDGER>:8",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-033",
+      "category": "pathogen_missing",
+      "human_estimate_sec": 720,
+      "product_ms": 0.02,
+      "verdict": "unlinked",
+      "rule": "R1",
+      "anchor": "<CSSD-LEDGER>:9",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-034",
+      "category": "pathogen_missing",
+      "human_estimate_sec": 720,
+      "product_ms": 0.05,
+      "verdict": "unlinked",
+      "rule": "R1",
+      "anchor": "<CSSD-LEDGER>:10",
+      "anchored": true
+    },
+    {
+      "case_id": "GLD-035",
+      "category": "pathogen_missing",
+      "human_estimate_sec": 720,
+      "product_ms": 0.03,
+      "verdict": "unlinked",
+      "rule": "R1",
+      "anchor": "<CSSD-LEDGER>:11",
+      "anchored": true
+    }
+  ]
+}

@@ -1,0 +1,1229 @@
+{
+  "generatedAt": "2026-12-24T13:56:07.799Z",
+  "goldVersion": "gold-70-v1",
+  "kernelVersion": "kernel-v1",
+  "timingVersion": "window-v2",
+  "thresholds": {
+    "precisionMin": 0.9,
+    "recallMin": 0.85,
+    "rejectRateMin": 0.1,
+    "rejectRateMax": 0.35
+  },
+  "metrics": {
+    "total": 70,
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "tn": 40,
+    "precision": 1,
+    "recall": 1,
+    "rejectRate": 0.17142857142857143,
+    "rejectCount": 12,
+    "misclassifications": []
+  },
+  "passed": true,
+  "failures": [],
+  "perCase": [
+    {
+      "case_id": "GLD-001",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP01-20240301-001|SSD-A01|2024-03-01 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 2
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-002",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP01-20240301-001|SSD-A01|2024-03-01 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 3
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-003",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP02-20240306-001|SSD-A02|2024-03-06 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 4
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-004",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP03-20240302-002|SSD-A02|2024-03-02 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 5
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-005",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP03-20240302-002|SSD-A02|2024-03-02 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 6
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-006",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP04-20240328-003|SSD-B01|2024-03-28 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 7
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-007",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP05-20240330-004|SSD-B01|2024-03-30 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 8
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-008",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP05-20240330-004|SSD-B01|2024-03-30 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 9
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-009",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP06-20240404-005|SSD-A01|2024-04-04 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 10
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-010",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP07-20240408-006|SSD-A01|2024-04-08 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 11
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-011",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP07-20240408-006|SSD-A01|2024-04-08 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 12
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-012",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP08-20240412-007|SSD-B02|2024-04-12 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 13
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-013",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP09-20240414-008|SSD-B02|2024-04-14 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 14
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-014",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP10-20240419-009|SSD-A02|2024-04-19 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 15
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-015",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP10-20240419-009|SSD-A02|2024-04-19 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 16
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-016",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP11-20240427-010|SSD-C01|2024-04-27 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 17
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-017",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP12-20240501-011|SSD-C01|2024-05-01 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 18
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-018",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP12-20240429-011|SSD-C01|2024-05-01 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 19
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-019",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP13-20240506-012|SSD-C02|2024-05-06 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 20
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-020",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP14-20240508-013|SSD-C02|2024-05-08 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 21
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-021",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP15-20240513-001|SSD-A03|2024-05-13 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 22
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-022",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP16-20240515-014|SSD-A03|2024-05-15 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 23
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-023",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP17-20240513-015|SSD-A03|2024-05-13 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 24
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-024",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP18-20240528-016|SSD-B03|2024-05-28 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 25
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-025",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP18-20240528-016|SSD-B03|2024-05-28 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 26
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-026",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTXP19-20240601-017|SSD-B03|2024-06-01 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 27
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-027",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP20-20240605-018|SSD-C03|2024-06-05 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 28
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-028",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP21-20240611-019|SSD-C03|2024-06-11 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 29
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-029",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP21-20240611-019|SSD-C03|2024-06-11 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 30
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-030",
+      "category": "positive",
+      "expected_verdict": "linked",
+      "actual_verdict": "linked",
+      "rule": "R1+R2+R3",
+      "reasonCode": "OK",
+      "basis": "病例→台次观察窗与编码通过；三元键 LOTP22-20240615-020|SSD-A02|2024-06-15 唯一且领用台次一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 31
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-031",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 32
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-032",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 33
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-033",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 34
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-034",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 35
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-035",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 36
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-036",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 37
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-037",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 38
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-038",
+      "category": "pathogen_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 39
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-039",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "OR_NO_MISMATCH",
+      "basis": "OR_NO_MISMATCH: 领用台次与病例台次不一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 40
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-040",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "STERILIZE_AFTER_SURGERY",
+      "basis": "STERILIZE_AFTER_SURGERY: 灭菌日期晚于手术开始",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 41
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-041",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "OR_NO_MISMATCH",
+      "basis": "OR_NO_MISMATCH: 领用台次与病例台次不一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 42
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-042",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "NO_OR_NO",
+      "basis": "NO_OR_NO: 台账有领用事实但缺台次号",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 43
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-043",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "ISSUE_TIME_GAP",
+      "basis": "领用时间与手术开始时间相差超过一日，跨日错配",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 44
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-044",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "OR_NO_MISMATCH",
+      "basis": "OR_NO_MISMATCH: 领用台次与病例台次不一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 45
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-045",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_SEQ_MINORITY",
+      "basis": "批号族 LOTP08-20240412- 的序号 099 与台账多数不一致，非同一灭菌批",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 46
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-046",
+      "category": "lot_or_mismatch",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "OR_NO_MISMATCH",
+      "basis": "OR_NO_MISMATCH: 领用台次与病例台次不一致",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 47
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-047",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP01-20240301-001 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 48
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-048",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP02-20240306-001 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 49
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-049",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LOT_DATE_UNCORROBORATED",
+      "basis": "批号内嵌日期 19240302 与灭菌日期 2024-03-05 不一致且无台账佐证",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 50
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-050",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP04-20240328-003 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 51
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-051",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP05-20240330-004 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 52
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-052",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP06-20240404-005 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 53
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-053",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP07-20240408-006 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 54
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-054",
+      "category": "lot_alias",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R2",
+      "reasonCode": "LEDGER_TRIPLE_MINORITY",
+      "basis": "批号 LOTP08-20240412-007 的三元键与台账多数不一致（异写后仍不收敛），不判关联",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 55
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-055",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 2 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 56
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP01-20240301-001",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-03-01"
+          },
+          "keyText": "LOTP01-20240301-001|SSD-A01|2024-03-01",
+          "orNo": "<OR-N25>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 56
+        },
+        {
+          "key": {
+            "lotNo": "LOTP02-20240302-002",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-03-02"
+          },
+          "keyText": "LOTP02-20240302-002|SSD-A01|2024-03-02",
+          "orNo": "<OR-N25>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 57
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-056",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 2 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 57
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP02-20240306-001",
+            "sterilizerId": "SSD-A02",
+            "sterilizeDate": "2024-03-06"
+          },
+          "keyText": "LOTP02-20240306-001|SSD-A02|2024-03-06",
+          "orNo": "<OR-N26>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 57
+        },
+        {
+          "key": {
+            "lotNo": "LOTP02-20240306-002",
+            "sterilizerId": "SSD-A02",
+            "sterilizeDate": "2024-03-06"
+          },
+          "keyText": "LOTP02-20240306-002|SSD-A02|2024-03-06",
+          "orNo": "<OR-N26>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 58
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-057",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 3 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 58
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP04-20240328-003",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-28"
+          },
+          "keyText": "LOTP04-20240328-003|SSD-B01|2024-03-28",
+          "orNo": "<OR-N27>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 58
+        },
+        {
+          "key": {
+            "lotNo": "LOTP04-20240328-004",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-28"
+          },
+          "keyText": "LOTP04-20240328-004|SSD-B01|2024-03-28",
+          "orNo": "<OR-N27>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 59
+        },
+        {
+          "key": {
+            "lotNo": "LOTP04-20240329-005",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-29"
+          },
+          "keyText": "LOTP04-20240329-005|SSD-B01|2024-03-29",
+          "orNo": "<OR-N27>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 60
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-058",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 2 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 59
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP05-20240330-004",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-30"
+          },
+          "keyText": "LOTP05-20240330-004|SSD-B01|2024-03-30",
+          "orNo": "<OR-N28>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 59
+        },
+        {
+          "key": {
+            "lotNo": "LOTP05-20240330-004",
+            "sterilizerId": "SSD-B02",
+            "sterilizeDate": "2024-03-30"
+          },
+          "keyText": "LOTP05-20240330-004|SSD-B02|2024-03-30",
+          "orNo": "<OR-N28>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 60
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-059",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 2 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 60
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP06-20240404-005",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-04-04"
+          },
+          "keyText": "LOTP06-20240404-005|SSD-A01|2024-04-04",
+          "orNo": "<OR-N29>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 60
+        },
+        {
+          "key": {
+            "lotNo": "LOTP06-20240404-005",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-04-04"
+          },
+          "keyText": "LOTP06-20240404-005|SSD-A01|2024-04-04",
+          "orNo": "<OR-N29>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 61
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-060",
+      "category": "one_or_many_lots",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R7",
+      "reasonCode": "CARDINALITY_ONE_OR_MANY_LOTS",
+      "basis": "同台次领用事实 2 行，基数 > 1，列候选转人工确认",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 61
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP07-20240408-006",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-04-08"
+          },
+          "keyText": "LOTP07-20240408-006|SSD-A01|2024-04-08",
+          "orNo": "<OR-N30>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 61
+        },
+        {
+          "key": {
+            "lotNo": "LOTP10-20240419-009",
+            "sterilizerId": "SSD-A02",
+            "sterilizeDate": "2024-04-19"
+          },
+          "keyText": "LOTP10-20240419-009|SSD-A02|2024-04-19",
+          "orNo": "<OR-N30>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 62
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-061",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_SITE_CODE_UNCLEAR: 感染部位编码缺失或仅来自描述文本，口径不同源",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 62
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP01-20240301-001",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-03-01"
+          },
+          "keyText": "LOTP01-20240301-001|SSD-A01|2024-03-01",
+          "orNo": "<OR-N31>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 62
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-062",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_SITE_CODE_MISMATCH: 感染部位编码 PNEUMONIA 与手术编码 ABDO-CHOLE 不同源",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 63
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP03-20240302-002",
+            "sterilizerId": "SSD-A02",
+            "sterilizeDate": "2024-03-02"
+          },
+          "keyText": "LOTP03-20240302-002|SSD-A02|2024-03-02",
+          "orNo": "<OR-N32>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 63
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-063",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_INCISION_OUT_OF_SCOPE: 切口类型 III 不在 I/II 监测口径内",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 64
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP04-20240328-003",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-28"
+          },
+          "keyText": "LOTP04-20240328-003|SSD-B01|2024-03-28",
+          "orNo": "<OR-N33>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 64
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-064",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_SITE_CODE_MISMATCH: 感染部位编码 SSI-ORTHO-HIP 与手术编码 ORTHO-KNEE 不同源",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 65
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP21-20240611-019",
+            "sterilizerId": "SSD-C03",
+            "sterilizeDate": "2024-06-11"
+          },
+          "keyText": "LOTP21-20240611-019|SSD-C03|2024-06-11",
+          "orNo": "<OR-N34>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 65
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-065",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_SITE_CODE_UNCLEAR: 感染部位编码缺失或仅来自描述文本，口径不同源",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 66
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP05-20240330-004",
+            "sterilizerId": "SSD-B01",
+            "sterilizeDate": "2024-03-30"
+          },
+          "keyText": "LOTP05-20240330-004|SSD-B01|2024-03-30",
+          "orNo": "<OR-N35>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 66
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-066",
+      "category": "site_conflict",
+      "expected_verdict": "reject",
+      "actual_verdict": "reject",
+      "rule": "R6",
+      "reasonCode": "SITE_CONFLICT",
+      "basis": "R6_SITE_CODE_MISMATCH: 感染部位编码 UTI 与手术编码 ORTHO-HIP 不同源",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 67
+      },
+      "candidates": [
+        {
+          "key": {
+            "lotNo": "LOTP07-20240408-006",
+            "sterilizerId": "SSD-A01",
+            "sterilizeDate": "2024-04-08"
+          },
+          "keyText": "LOTP07-20240408-006|SSD-A01|2024-04-08",
+          "orNo": "<OR-N36>",
+          "sourceFile": "<CSSD-LEDGER>",
+          "lineNo": 67
+        }
+      ]
+    },
+    {
+      "case_id": "GLD-067",
+      "category": "or_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 68
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-068",
+      "category": "or_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 69
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-069",
+      "category": "or_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 70
+      },
+      "candidates": []
+    },
+    {
+      "case_id": "GLD-070",
+      "category": "or_missing",
+      "expected_verdict": "unlinked",
+      "actual_verdict": "unlinked",
+      "rule": "R1",
+      "reasonCode": "R1_ELEMENT_MISSING",
+      "basis": "台次号 / 手术开始时间 / 病原体 / 送检日期缺项，R1 时间窗无法建立",
+      "anchor": {
+        "sourceFile": "<CSSD-LEDGER>",
+        "lineNo": 71
+      },
+      "candidates": []
+    }
+  ]
+}

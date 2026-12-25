@@ -1,0 +1,102 @@
+/* 设计令牌 —— 由 scripts/gen-tokens.mjs 从 src/im/tokens.json 生成，请勿手改。 */
+/* 真源：src/im/tokens.json；唯一出口：src/im/theme.ts。 */
+
+:root {
+  /* 中性层 */
+  --color-bg: #F7F8F8;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F4F5;
+  --color-border: #E3E7EA;
+  --color-border-strong: #C9D1D6;
+  --color-text: #1A1F24;
+  --color-text-muted: #5B6670;
+  --color-text-placeholder: #98A2AC;
+  --color-primary: #1F3A5F;
+  --color-primary-soft: #EAF0F6;
+  --color-on-primary: #FFFFFF;
+  --color-danger: #B42318;
+  --color-danger-soft: #FCEBEA;
+  --color-warning: #B54708;
+  --color-warning-soft: #FDF3E7;
+  --color-success: #067647;
+  --color-success-soft: #E7F4EE;
+  --color-info: #175CD3;
+  --color-info-soft: #EAF1FD;
+  --color-ring: #2E6BB8;
+
+  /* 字体 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+  --text-3xl: 32px;
+  --text-2xs-rem: 0.6875rem;
+  --text-xs-rem: 0.75rem;
+  --text-sm-rem: 0.8125rem;
+  --text-base-rem: 0.875rem;
+  --text-lg-rem: 1rem;
+  --text-xl-rem: 1.25rem;
+  --text-2xl-rem: 1.625rem;
+  --text-3xl-rem: 2rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-dense: 1.35;
+  --line-height-numeric: 1.1;
+
+  /* 间距栅格（4 基数，8 主格） */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* 圆角与阴影（阴影只三级） */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --shadow-1: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-2: 0 4px 8px rgba(16, 24, 40, 0.08);
+  --shadow-3: 0 12px 24px rgba(16, 24, 40, 0.12);
+
+  /* 动效（四档 + 三种缓动） */
+  --dur-1: 120ms;
+  --dur-2: 180ms;
+  --dur-3: 240ms;
+  --dur-4: 320ms;
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: ease-in-out;
+
+  /* 图标与行高 */
+  --icon-sm: 14px;
+  --icon-md: 16px;
+  --icon-lg: 20px;
+  --row-height-compact: 32px;
+  --row-height-standard: 36px;
+  --row-height-clickable: 44px;
+}
+
+/* 焦点可见：与主色不同档，满足 3:1 对比（WCAG 1.4.11） */
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+/* 动效降级：IM 卡片本身零动效，服务端日志页在此统一降级 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
